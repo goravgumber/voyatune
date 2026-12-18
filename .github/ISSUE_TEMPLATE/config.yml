@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Community Discussions
+    url: https://github.com/goravgumber/voyatune/discussions
+    about: Ask questions, share trip feedback, or discuss new ideas.
+  - name: Official Website
+    url: https://voyatune.in
+    about: Visit the official VoyaTune website and download links.
